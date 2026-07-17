@@ -1,0 +1,20 @@
+[1] Prompt 1 (Thiết lập bối cảnh):
+Đóng vai trò là một IT Consultant & System Analyst. Hãy viết phần Giới thiệu (Introduction) và Phân tích Yêu cầu chung cho một Hệ thống Quản lý Bệnh viện Đa khoa (Smart Hospital). Hệ thống cần có ít nhất 3 phân hệ: Quản lý lịch hẹn, Quản lý hồ sơ bệnh án, Quản lý thanh toán. Có 3 đối tượng người dùng (Actor): Bệnh nhân, Bác sĩ, Quản trị viên (Admin).
+
+[2] Prompt 2 (Làm rõ User Stories):
+Rất tốt. Hãy viết danh sách các User Stories chi tiết cho từng đối tượng người dùng (Bệnh nhân, Bác sĩ, Quản trị viên) theo format: "Là một [Actor], tôi muốn [Action] để [Mục đích]". 
+
+[3] Prompt 3 (Vẽ sơ đồ Use Case):
+Hãy thiết kế sơ đồ Use Case cho hệ thống này bằng mã Mermaid. Hiển thị rõ các mối quan hệ nếu có.
+
+[4] Prompt 4 (Tối ưu thiết kế - Thêm Actor mới):
+Sơ đồ Use Case đang thiếu Actor "Nhân viên Lễ tân" (Receptionist) để quản lý việc check-in trực tiếp và thu ngân tại quầy. Hãy thêm Actor Lễ tân, bổ sung User Stories cho Lễ tân và cập nhật lại Use Case diagram.
+
+[5] Prompt 5 (Thiết kế dữ liệu - ERD):
+Tốt lắm. Bây giờ hãy chuyển sang thiết kế cơ sở dữ liệu. Hãy vẽ sơ đồ Thực thể - Mối quan hệ (ERD) bằng mã Mermaid cho cơ sở dữ liệu trên. Liệt kê các thực thể như Patient, Doctor, Appointment, MedicalRecord, Payment, Receptionist, v.v. và các thuộc tính chính.
+
+[6] Prompt 6 (Tinh chỉnh ERD):
+Hãy thêm trường trạng thái (status: pending, confirmed, cancelled, completed) vào bảng Appointment, và phương thức thanh toán (payment_method) vào bảng Payment. Cập nhật lại sơ đồ ERD.
+
+[7] Prompt 7 (Tổng hợp SRS):
+Tuyệt vời. Bây giờ hãy tổng hợp lại toàn bộ nội dung từ trước đến nay thành một tài liệu Đặc tả Yêu cầu Phần mềm (SRS - Software Requirements Specification) hoàn chỉnh. Hãy tổ chức thành các phần rõ ràng: 1. Giới thiệu, 2. Actors & User Stories, 3. Chức năng cốt lõi, 4. Sơ đồ Use Case (Mermaid), 5. Sơ đồ ERD (Mermaid). Không sử dụng các câu rào trước đón sau như "Here is your document..." hoặc "I hope this helps...".
